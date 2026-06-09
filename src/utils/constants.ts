@@ -1,0 +1,9 @@
+export const TICK_MS = 50;
+export const PROGRESS_UPDATE_THRESHOLD = 0.01;
+export const MAX_OFFLINE_MS = 24 * 60 * 60 * 1000;
+export const AUTOSAVE_INTERVAL_MS = 30_000;
+export const MAX_COMBAT_LOG = 30;
+export const SAVE_KEY = 'melvor_save';
+export const SAVE_VERSION = 1;
+export const PLAYER_BASE_HP = 100;
+export const PLAYER_BASE_ATTACK_SPEED = 2400;
